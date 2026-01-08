@@ -1,0 +1,328 @@
+Chain
+	Aln	1	+reference_115_aligned_1_F_99_5137_0 120 4466 5201 -edge_1_0_+disjointig_1_0_6401 1444 5815 6401 -1 -1 3205 0.0422683
+Chain
+	Aln	0	-reference_115_aligned_1_F_99_5137_0 734 5080 5201 +edge_1_0_+disjointig_1_0_6401 585 4956 6401 -1 -1 3205 0.0422683
+Chain
+	Aln	1	+reference_215_aligned_216_F_1335_4139_12 1336 5400 5426 -edge_1_0_+disjointig_1_0_6401 1520 5643 6401 -1 -1 2941 0.0432577
+Chain
+	Aln	0	-reference_215_aligned_216_F_1335_4139_12 25 4089 5426 +edge_1_0_+disjointig_1_0_6401 757 4880 6401 -1 -1 2941 0.0432577
+Chain
+	Aln	0	+reference_323_aligned_338_R_108_5108_1 929 5045 5178 +edge_1_0_+disjointig_1_0_6401 586 4751 6401 -1 -1 3338 0.0359879
+Chain
+	Aln	1	-reference_323_aligned_338_R_108_5108_1 132 4248 5178 -edge_1_0_+disjointig_1_0_6401 1649 5814 6401 -1 -1 3338 0.0359879
+Chain
+	Aln	0	+reference_820_aligned_10_R_73_4498_253 1012 4570 4651 +edge_1_0_+disjointig_1_0_6401 607 4246 6401 -1 -1 2943 0.0294733
+Chain
+	Aln	1	-reference_820_aligned_10_R_73_4498_253 80 3638 4651 -edge_1_0_+disjointig_1_0_6401 2154 5793 6401 -1 -1 2943 0.0294733
+Chain
+	Aln	1	+reference_153_aligned_207_F_11_3106_115 12 3080 3196 -edge_1_0_+disjointig_1_0_6401 1458 4562 6401 -1 -1 2241 0.0399012
+Chain
+	Aln	0	-reference_153_aligned_207_F_11_3106_115 115 3183 3196 +edge_1_0_+disjointig_1_0_6401 1838 4942 6401 -1 -1 2241 0.0399012
+Chain
+	Aln	1	+reference_72_aligned_204_F_1287_3187_20 1316 4419 4440 -edge_1_0_+disjointig_1_0_6401 1403 4562 6401 -1 -1 2385 0.0377638
+Chain
+	Aln	0	-reference_72_aligned_204_F_1287_3187_20 20 3123 4440 +edge_1_0_+disjointig_1_0_6401 1838 4997 6401 -1 -1 2385 0.0377638
+Chain
+	Aln	1	+reference_422_aligned_304_F_106_4112_0 144 4090 4098 -edge_1_0_+disjointig_1_0_6401 1768 5814 6401 -1 -1 2871 0.0432027
+Chain
+	Aln	0	-reference_422_aligned_304_F_106_4112_0 7 3953 4098 +edge_1_0_+disjointig_1_0_6401 586 4632 6401 -1 -1 2871 0.0432027
+Chain
+	Aln	0	+reference_149_aligned_124_R_115_4871_0 578 4796 4930 +edge_1_0_+disjointig_1_0_6401 655 4927 6401 -1 -1 3022 0.040976
+Chain
+	Aln	1	-reference_149_aligned_124_R_115_4871_0 133 4351 4930 -edge_1_0_+disjointig_1_0_6401 1473 5745 6401 -1 -1 3022 0.040976
+Chain
+	Aln	0	+reference_999_aligned_184_R_36_3468_735 771 4122 4159 +edge_1_0_+disjointig_1_0_6401 671 4097 6401 -1 -1 2567 0.0385587
+Chain
+	Aln	1	-reference_999_aligned_184_R_36_3468_735 36 3387 4159 -edge_1_0_+disjointig_1_0_6401 2303 5729 6401 -1 -1 2567 0.0385587
+Chain
+	Aln	1	+reference_588_aligned_241_F_27_3535_574 46 3467 4056 -edge_1_0_+disjointig_1_0_6401 1910 5412 6401 -1 -1 2587 0.0414628
+Chain
+	Aln	0	-reference_588_aligned_241_F_27_3535_574 588 4009 4056 +edge_1_0_+disjointig_1_0_6401 988 4490 6401 -1 -1 2587 0.0414628
+Chain
+	Aln	0	+reference_921_aligned_70_R_118_3195_1670 1671 4837 4967 +edge_1_0_+disjointig_1_0_6401 982 4163 6401 -1 -1 2510 0.0343934
+Chain
+	Aln	1	-reference_921_aligned_70_R_118_3195_1670 129 3295 4967 -edge_1_0_+disjointig_1_0_6401 2237 5418 6401 -1 -1 2510 0.0343934
+Chain
+	Aln	1	+reference_218_aligned_251_F_5_5157_112 15 4195 5161 -edge_1_0_+disjointig_1_0_6401 1533 5815 6401 -1 -1 3316 0.0323753
+Chain
+	Aln	0	-reference_218_aligned_251_F_5_5157_112 965 5145 5161 +edge_1_0_+disjointig_1_0_6401 585 4867 6401 -1 -1 3316 0.0323753
+Chain
+	Aln	1	+reference_906_aligned_6_F_6_4269_99 7 3553 4298 -edge_1_0_+disjointig_1_0_6401 2211 5815 6401 -1 -1 2910 0.0336378
+Chain
+	Aln	0	-reference_906_aligned_6_F_6_4269_99 744 4290 4298 +edge_1_0_+disjointig_1_0_6401 585 4189 6401 -1 -1 2910 0.0336378
+Chain
+	Aln	0	+reference_848_aligned_327_R_74_3798_360 495 4195 4270 +edge_1_0_+disjointig_1_0_6401 586 4248 6401 -1 -1 2781 0.0392964
+Chain
+	Aln	1	-reference_848_aligned_327_R_74_3798_360 74 3774 4270 -edge_1_0_+disjointig_1_0_6401 2152 5814 6401 -1 -1 2781 0.0392964
+Chain
+	Aln	1	+reference_930_aligned_246_F_1130_3765_8 1131 4613 4806 -edge_1_0_+disjointig_1_0_6401 2235 5815 6401 -1 -1 2885 0.0272416
+Chain
+	Aln	0	-reference_930_aligned_246_F_1130_3765_8 192 3674 4806 +edge_1_0_+disjointig_1_0_6401 585 4165 6401 -1 -1 2885 0.0272416
+Chain
+	Aln	1	+reference_69_aligned_77_F_197_4304_770 210 4233 5004 -edge_1_0_+disjointig_1_0_6401 1387 5676 6401 -1 -1 2816 0.0489577
+Chain
+	Aln	0	-reference_69_aligned_77_F_197_4304_770 770 4793 5004 +edge_1_0_+disjointig_1_0_6401 724 5013 6401 -1 -1 2816 0.0489577
+Chain
+	Aln	1	+reference_264_aligned_177_F_113_5120_0 114 4271 5109 -edge_1_0_+disjointig_1_0_6401 1569 5810 6401 -1 -1 3440 0.0331867
+Chain
+	Aln	0	-reference_264_aligned_177_F_113_5120_0 837 4994 5109 +edge_1_0_+disjointig_1_0_6401 590 4831 6401 -1 -1 3440 0.0331867
+Chain
+	Aln	0	+reference_304_aligned_237_R_20_5047_462 1287 5343 5374 +edge_1_0_+disjointig_1_0_6401 586 4782 6401 -1 -1 3073 0.0376109
+Chain
+	Aln	1	-reference_304_aligned_237_R_20_5047_462 30 4086 5374 -edge_1_0_+disjointig_1_0_6401 1618 5814 6401 -1 -1 3073 0.0376109
+Chain
+	Aln	1	+reference_426_aligned_125_F_142_4943_23 143 4128 5008 -edge_1_0_+disjointig_1_0_6401 1731 5797 6401 -1 -1 3189 0.0339495
+Chain
+	Aln	0	-reference_426_aligned_125_F_142_4943_23 879 4864 5008 +edge_1_0_+disjointig_1_0_6401 603 4669 6401 -1 -1 3189 0.0339495
+Chain
+	Aln	0	+reference_1023_aligned_289_R_52_4161_464 1174 4518 4571 +edge_1_0_+disjointig_1_0_6401 622 4073 6401 -1 -1 2749 0.0383597
+Chain
+	Aln	1	-reference_1023_aligned_289_R_52_4161_464 52 3396 4571 -edge_1_0_+disjointig_1_0_6401 2327 5778 6401 -1 -1 2749 0.0383597
+Chain
+	Aln	1	+reference_113_aligned_21_F_36_5196_86 137 4348 5244 -edge_1_0_+disjointig_1_0_6401 1516 5805 6401 -1 -1 3438 0.0308229
+Chain
+	Aln	0	-reference_113_aligned_21_F_36_5196_86 895 5106 5244 +edge_1_0_+disjointig_1_0_6401 595 4884 6401 -1 -1 3438 0.0308229
+Chain
+	Aln	1	+reference_1158_aligned_65_F_10_3644_106 27 3301 3652 -edge_1_0_+disjointig_1_0_6401 2479 5815 6401 -1 -1 2521 0.0414695
+Chain
+	Aln	0	-reference_1158_aligned_65_F_10_3644_106 350 3624 3652 +edge_1_0_+disjointig_1_0_6401 585 3921 6401 -1 -1 2521 0.0414695
+Chain
+	Aln	1	+reference_844_aligned_142_F_627_3471_1 628 3997 3999 -edge_1_0_+disjointig_1_0_6401 2149 5618 6401 -1 -1 2321 0.0462913
+Chain
+	Aln	0	-reference_844_aligned_142_F_627_3471_1 1 3370 3999 +edge_1_0_+disjointig_1_0_6401 782 4251 6401 -1 -1 2321 0.0462913
+Chain
+	Aln	1	+reference_207_aligned_329_F_1055_4256_42 1056 5269 5312 -edge_1_0_+disjointig_1_0_6401 1512 5766 6401 -1 -1 3360 0.0309009
+Chain
+	Aln	0	-reference_207_aligned_329_F_1055_4256_42 42 4255 5312 +edge_1_0_+disjointig_1_0_6401 634 4888 6401 -1 -1 3360 0.0309009
+Chain
+	Aln	1	+reference_51_aligned_411_F_6_5100_150 6 4343 5102 -edge_1_0_+disjointig_1_0_6401 1355 5815 6401 -1 -1 3436 0.0357829
+Chain
+	Aln	0	-reference_51_aligned_411_F_6_5100_150 758 5095 5102 +edge_1_0_+disjointig_1_0_6401 585 5045 6401 -1 -1 3436 0.0357829
+Chain
+	Aln	0	+reference_268_aligned_44_R_96_5099_3 861 4844 4941 +edge_1_0_+disjointig_1_0_6401 672 4828 6401 -1 -1 2936 0.044176
+Chain
+	Aln	1	-reference_268_aligned_44_R_96_5099_3 96 4079 4941 -edge_1_0_+disjointig_1_0_6401 1572 5728 6401 -1 -1 2936 0.044176
+Chain
+	Aln	0	+reference_976_aligned_166_R_42_4315_744 1512 4806 4849 +edge_1_0_+disjointig_1_0_6401 596 4120 6401 -1 -1 2416 0.03992
+Chain
+	Aln	1	-reference_976_aligned_166_R_42_4315_744 42 3336 4849 -edge_1_0_+disjointig_1_0_6401 2280 5804 6401 -1 -1 2416 0.03992
+Chain
+	Aln	0	+reference_629_aligned_328_R_102_4339_17 534 4185 4288 +edge_1_0_+disjointig_1_0_6401 647 4467 6401 -1 -1 2845 0.0339285
+Chain
+	Aln	1	-reference_629_aligned_328_R_102_4339_17 102 3753 4288 -edge_1_0_+disjointig_1_0_6401 1933 5753 6401 -1 -1 2845 0.0339285
+Chain
+	Aln	1	+reference_210_aligned_402_F_94_4932_31 94 4263 4904 -edge_1_0_+disjointig_1_0_6401 1514 5815 6401 -1 -1 3159 0.037384
+Chain
+	Aln	0	-reference_210_aligned_402_F_94_4932_31 640 4809 4904 +edge_1_0_+disjointig_1_0_6401 585 4886 6401 -1 -1 3159 0.037384
+Chain
+	Aln	0	+reference_858_aligned_20_R_726_4225_356 940 4501 5228 +edge_1_0_+disjointig_1_0_6401 586 4238 6401 -1 -1 2726 0.0385594
+Chain
+	Aln	1	-reference_858_aligned_20_R_726_4225_356 726 4287 5228 -edge_1_0_+disjointig_1_0_6401 2162 5814 6401 -1 -1 2726 0.0385594
+Chain
+	Aln	0	+reference_41_aligned_73_R_13_5078_267 951 5285 5299 +edge_1_0_+disjointig_1_0_6401 667 5055 6401 -1 -1 3408 0.0370287
+Chain
+	Aln	1	-reference_41_aligned_73_R_13_5078_267 13 4347 5299 -edge_1_0_+disjointig_1_0_6401 1345 5733 6401 -1 -1 3408 0.0370287
+Chain
+	Aln	0	+reference_78_aligned_163_R_546_4282_3 3 4264 4810 +edge_1_0_+disjointig_1_0_6401 737 5019 6401 -1 -1 3439 0.0342437
+Chain
+	Aln	1	-reference_78_aligned_163_R_546_4282_3 545 4806 4810 -edge_1_0_+disjointig_1_0_6401 1381 5663 6401 -1 -1 3439 0.0342437
+Chain
+	Aln	1	+reference_923_aligned_254_F_715_3580_9 716 4228 4250 -edge_1_0_+disjointig_1_0_6401 2228 5793 6401 -1 -1 2668 0.0406334
+Chain
+	Aln	0	-reference_923_aligned_254_F_715_3580_9 21 3533 4250 +edge_1_0_+disjointig_1_0_6401 607 4172 6401 -1 -1 2668 0.0406334
+Chain
+	Aln	0	+reference_53_aligned_390_R_980_4137_7 45 4024 5005 +edge_1_0_+disjointig_1_0_6401 943 5043 6401 -1 -1 3179 0.0361164
+Chain
+	Aln	1	-reference_53_aligned_390_R_980_4137_7 980 4959 5005 -edge_1_0_+disjointig_1_0_6401 1357 5457 6401 -1 -1 3179 0.0361164
+Chain
+	Aln	0	+reference_351_aligned_74_R_445_4727_4 634 4690 5136 +edge_1_0_+disjointig_1_0_6401 669 4745 6401 -1 -1 3138 0.0395869
+Chain
+	Aln	1	-reference_351_aligned_74_R_445_4727_4 445 4501 5136 -edge_1_0_+disjointig_1_0_6401 1655 5731 6401 -1 -1 3138 0.0395869
+Chain
+	Aln	1	+reference_101_aligned_132_F_9_4273_95 9 4127 4223 -edge_1_0_+disjointig_1_0_6401 1405 5677 6401 -1 -1 3029 0.04252
+Chain
+	Aln	0	-reference_101_aligned_132_F_9_4273_95 95 4213 4223 +edge_1_0_+disjointig_1_0_6401 723 4995 6401 -1 -1 3029 0.04252
+Chain
+	Aln	0	+reference_334_aligned_326_R_78_4794_17 641 4722 4800 +edge_1_0_+disjointig_1_0_6401 596 4763 6401 -1 -1 2858 0.0461021
+Chain
+	Aln	1	-reference_334_aligned_326_R_78_4794_17 77 4158 4800 -edge_1_0_+disjointig_1_0_6401 1637 5804 6401 -1 -1 2858 0.0461021
+Chain
+	Aln	0	+reference_184_aligned_41_R_113_4189_1 1 4137 4251 +edge_1_0_+disjointig_1_0_6401 724 4912 6401 -1 -1 3274 0.0373124
+Chain
+	Aln	1	-reference_184_aligned_41_R_113_4189_1 113 4249 4251 -edge_1_0_+disjointig_1_0_6401 1488 5676 6401 -1 -1 3274 0.0373124
+Chain
+	Aln	0	+reference_405_aligned_83_R_191_3550_1537 1537 4960 5152 +edge_1_0_+disjointig_1_0_6401 1142 4691 6401 -1 -1 2603 0.0357062
+Chain
+	Aln	1	-reference_405_aligned_83_R_191_3550_1537 191 3614 5152 -edge_1_0_+disjointig_1_0_6401 1709 5258 6401 -1 -1 2603 0.0357062
+Chain
+	Aln	1	+reference_124_aligned_164_F_35_4327_535 85 4232 4803 -edge_1_0_+disjointig_1_0_6401 1485 5717 6401 -1 -1 3097 0.041598
+Chain
+	Aln	0	-reference_124_aligned_164_F_35_4327_535 570 4717 4803 +edge_1_0_+disjointig_1_0_6401 683 4915 6401 -1 -1 3097 0.041598
+Chain
+	Aln	1	+reference_37_aligned_437_F_115_5379_5 134 4317 5207 -edge_1_0_+disjointig_1_0_6401 1359 5815 6401 -1 -1 3070 0.0381354
+Chain
+	Aln	0	-reference_37_aligned_437_F_115_5379_5 889 5072 5207 +edge_1_0_+disjointig_1_0_6401 585 5041 6401 -1 -1 3070 0.0381354
+Chain
+	Aln	0	+reference_84_aligned_94_R_12_5222_113 919 5243 5256 +edge_1_0_+disjointig_1_0_6401 586 5012 6401 -1 -1 3427 0.0337033
+Chain
+	Aln	1	-reference_84_aligned_94_R_12_5222_113 12 4336 5256 -edge_1_0_+disjointig_1_0_6401 1388 5814 6401 -1 -1 3427 0.0337033
+Chain
+	Aln	0	+reference_332_aligned_265_R_1356_4145_42 50 3992 5368 +edge_1_0_+disjointig_1_0_6401 629 4747 6401 -1 -1 2887 0.0450048
+Chain
+	Aln	1	-reference_332_aligned_265_R_1356_4145_42 1375 5317 5368 -edge_1_0_+disjointig_1_0_6401 1653 5771 6401 -1 -1 2887 0.0450048
+Chain
+	Aln	0	+reference_1246_aligned_127_R_99_4139_0 828 4005 4104 +edge_1_0_+disjointig_1_0_6401 586 3851 6401 -1 -1 2228 0.0460687
+Chain
+	Aln	1	-reference_1246_aligned_127_R_99_4139_0 98 3275 4104 -edge_1_0_+disjointig_1_0_6401 2549 5814 6401 -1 -1 2228 0.0460687
+Chain
+	Aln	1	+reference_901_aligned_268_F_81_4144_906 82 3600 5078 -edge_1_0_+disjointig_1_0_6401 2206 5769 6401 -1 -1 2719 0.0407657
+Chain
+	Aln	0	-reference_901_aligned_268_F_81_4144_906 1477 4995 5078 +edge_1_0_+disjointig_1_0_6401 631 4194 6401 -1 -1 2719 0.0407657
+Chain
+	Aln	1	+reference_11_aligned_113_F_1316_4133_22 3 5394 5416 -edge_1_0_+disjointig_1_0_6401 2 5448 6401 -1 -1 4456 0.0269361
+Chain
+	Aln	0	-reference_11_aligned_113_F_1316_4133_22 21 5412 5416 +edge_1_0_+disjointig_1_0_6401 952 6398 6401 -1 -1 4456 0.0269361
+Chain
+	Aln	1	+reference_528_aligned_266_F_1304_4203_1 1317 5151 5371 -edge_1_0_+disjointig_1_0_6401 1846 5815 6401 -1 -1 2935 0.0395157
+Chain
+	Aln	0	-reference_528_aligned_266_F_1304_4203_1 219 4053 5371 +edge_1_0_+disjointig_1_0_6401 585 4554 6401 -1 -1 2935 0.0395157
+Chain
+	Aln	1	+reference_850_aligned_151_F_24_4504_253 25 3650 4742 -edge_1_0_+disjointig_1_0_6401 2155 5815 6401 -1 -1 2922 0.0350689
+Chain
+	Aln	0	-reference_850_aligned_151_F_24_4504_253 1091 4716 4742 +edge_1_0_+disjointig_1_0_6401 585 4245 6401 -1 -1 2922 0.0350689
+Chain
+	Aln	1	+reference_1_aligned_205_F_91_4810_56 102 4485 4841 -edge_1_0_+disjointig_1_0_6401 1316 5815 6401 -1 -1 3454 0.0345947
+Chain
+	Aln	0	-reference_1_aligned_205_F_91_4810_56 355 4738 4841 +edge_1_0_+disjointig_1_0_6401 585 5084 6401 -1 -1 3454 0.0345947
+Chain
+	Aln	1	+reference_577_aligned_258_F_85_4566_177 86 3957 4759 -edge_1_0_+disjointig_1_0_6401 1882 5815 6401 -1 -1 3086 0.0326949
+Chain
+	Aln	0	-reference_577_aligned_258_F_85_4566_177 801 4672 4759 +edge_1_0_+disjointig_1_0_6401 585 4518 6401 -1 -1 3086 0.0326949
+Chain
+	Aln	1	+reference_594_aligned_353_F_1067_3611_12 1085 4682 4695 -edge_1_0_+disjointig_1_0_6401 1915 5508 6401 -1 -1 2751 0.0343996
+Chain
+	Aln	0	-reference_594_aligned_353_F_1067_3611_12 12 3609 4695 +edge_1_0_+disjointig_1_0_6401 892 4485 6401 -1 -1 2751 0.0343996
+Chain
+	Aln	0	+reference_438_aligned_382_R_113_4898_1 877 4835 4949 +edge_1_0_+disjointig_1_0_6401 651 4658 6401 -1 -1 2894 0.038981
+Chain
+	Aln	1	-reference_438_aligned_382_R_113_4898_1 113 4071 4949 -edge_1_0_+disjointig_1_0_6401 1742 5749 6401 -1 -1 2894 0.038981
+Chain
+	Aln	0	+reference_580_aligned_67_R_13_3767_245 245 3974 3994 +edge_1_0_+disjointig_1_0_6401 750 4509 6401 -1 -1 3132 0.0277763
+Chain
+	Aln	1	-reference_580_aligned_67_R_13_3767_245 19 3748 3994 -edge_1_0_+disjointig_1_0_6401 1891 5650 6401 -1 -1 3132 0.0277763
+Chain
+	Aln	0	+reference_139_aligned_162_R_6_4783_89 483 4739 4745 +edge_1_0_+disjointig_1_0_6401 586 4958 6401 -1 -1 2877 0.0481879
+Chain
+	Aln	1	-reference_139_aligned_162_R_6_4783_89 5 4261 4745 -edge_1_0_+disjointig_1_0_6401 1442 5814 6401 -1 -1 2877 0.0481879
+Chain
+	Aln	1	+reference_1139_aligned_253_F_1181_3774_29 1182 4427 4897 -edge_1_0_+disjointig_1_0_6401 2444 5767 6401 -1 -1 2480 0.0424691
+Chain
+	Aln	0	-reference_1139_aligned_253_F_1181_3774_29 469 3714 4897 +edge_1_0_+disjointig_1_0_6401 633 3956 6401 -1 -1 2480 0.0424691
+Chain
+	Aln	0	+reference_1282_aligned_331_R_349_3488_712 975 4061 4431 +edge_1_0_+disjointig_1_0_6401 586 3789 6401 -1 -1 2265 0.0410408
+Chain
+	Aln	1	-reference_1282_aligned_331_R_349_3488_712 369 3455 4431 -edge_1_0_+disjointig_1_0_6401 2611 5814 6401 -1 -1 2265 0.0410408
+Chain
+	Aln	1	+reference_1128_aligned_374_F_90_3322_1205 91 3390 4596 -edge_1_0_+disjointig_1_0_6401 2433 5753 6401 -1 -1 2614 0.0321496
+Chain
+	Aln	0	-reference_1128_aligned_374_F_90_3322_1205 1205 4504 4596 +edge_1_0_+disjointig_1_0_6401 647 3967 6401 -1 -1 2614 0.0321496
+Chain
+	Aln	1	+reference_803_aligned_408_F_53_3709_585 79 4203 4205 -edge_1_0_+disjointig_1_0_6401 2129 6399 6401 -1 -1 3247 0.0310983
+Chain
+	Aln	0	-reference_803_aligned_408_F_53_3709_585 1 4125 4205 +edge_1_0_+disjointig_1_0_6401 1 4271 6401 -1 -1 3247 0.0310983
+Chain
+	Aln	1	+reference_14_aligned_310_F_108_5382_0 109 4499 5368 -edge_1_0_+disjointig_1_0_6401 1319 5815 6401 -1 -1 3560 0.0327654
+Chain
+	Aln	0	-reference_14_aligned_310_F_108_5382_0 868 5258 5368 +edge_1_0_+disjointig_1_0_6401 585 5081 6401 -1 -1 3560 0.0327654
+Chain
+	Aln	1	+reference_889_aligned_389_F_12_3581_103 19 3522 3625 -edge_1_0_+disjointig_1_0_6401 2201 5774 6401 -1 -1 2633 0.0374287
+Chain
+	Aln	0	-reference_889_aligned_389_F_12_3581_103 102 3605 3625 +edge_1_0_+disjointig_1_0_6401 626 4199 6401 -1 -1 2633 0.0374287
+Chain
+	Aln	1	+reference_213_aligned_212_F_15_4943_64 16 4272 4986 -edge_1_0_+disjointig_1_0_6401 1518 5815 6401 -1 -1 3580 0.0240997
+Chain
+	Aln	0	-reference_213_aligned_212_F_15_4943_64 713 4969 4986 +edge_1_0_+disjointig_1_0_6401 585 4882 6401 -1 -1 3580 0.0240997
+Chain
+	Aln	0	+reference_1104_aligned_385_R_1302_3757_24 376 3669 4972 +edge_1_0_+disjointig_1_0_6401 586 3992 6401 -1 -1 2335 0.0443604
+Chain
+	Aln	1	-reference_1104_aligned_385_R_1302_3757_24 1302 4595 4972 -edge_1_0_+disjointig_1_0_6401 2408 5814 6401 -1 -1 2335 0.0443604
+Chain
+	Aln	0	+reference_808_aligned_469_R_224_3955_1136 1387 4965 5195 +edge_1_0_+disjointig_1_0_6401 586 4280 6401 -1 -1 2520 0.0478247
+Chain
+	Aln	1	-reference_808_aligned_469_R_224_3955_1136 229 3807 5195 -edge_1_0_+disjointig_1_0_6401 2120 5814 6401 -1 -1 2520 0.0478247
+Chain
+	Aln	0	+reference_145_aligned_98_R_7_5222_141 980 5281 5288 +edge_1_0_+disjointig_1_0_6401 586 4952 6401 -1 -1 3365 0.0362057
+Chain
+	Aln	1	-reference_145_aligned_98_R_7_5222_141 6 4307 5288 -edge_1_0_+disjointig_1_0_6401 1448 5814 6401 -1 -1 3365 0.0362057
+Chain
+	Aln	0	+reference_441_aligned_112_R_9_4949_105 979 4871 4880 +edge_1_0_+disjointig_1_0_6401 601 4656 6401 -1 -1 2895 0.0381037
+Chain
+	Aln	1	-reference_441_aligned_112_R_9_4949_105 8 3900 4880 -edge_1_0_+disjointig_1_0_6401 1744 5799 6401 -1 -1 2895 0.0381037
+Chain
+	Aln	0	+reference_187_aligned_191_R_227_5107_5 777 5019 5261 +edge_1_0_+disjointig_1_0_6401 586 4895 6401 -1 -1 3531 0.0319622
+Chain
+	Aln	1	-reference_187_aligned_191_R_227_5107_5 241 4483 5261 -edge_1_0_+disjointig_1_0_6401 1505 5814 6401 -1 -1 3531 0.0319622
+Chain
+	Aln	1	+reference_224_aligned_302_F_370_5159_3 371 4563 5431 -edge_1_0_+disjointig_1_0_6401 1529 5815 6401 -1 -1 3052 0.0384875
+Chain
+	Aln	0	-reference_224_aligned_302_F_370_5159_3 867 5059 5431 +edge_1_0_+disjointig_1_0_6401 585 4871 6401 -1 -1 3052 0.0384875
+Chain
+	Aln	1	+reference_941_aligned_462_F_58_3391_889 59 3371 4261 -edge_1_0_+disjointig_1_0_6401 2246 5635 6401 -1 -1 2188 0.0553085
+Chain
+	Aln	0	-reference_941_aligned_462_F_58_3391_889 889 4201 4261 +edge_1_0_+disjointig_1_0_6401 765 4154 6401 -1 -1 2188 0.0553085
+Chain
+	Aln	1	+reference_1230_aligned_276_F_10_4002_93 10 3219 4065 -edge_1_0_+disjointig_1_0_6401 2534 5778 6401 -1 -1 2390 0.0370294
+Chain
+	Aln	0	-reference_1230_aligned_276_F_10_4002_93 845 4054 4065 +edge_1_0_+disjointig_1_0_6401 622 3866 6401 -1 -1 2390 0.0370294
+Chain
+	Aln	1	+reference_392_aligned_292_F_111_4620_0 129 4230 4714 -edge_1_0_+disjointig_1_0_6401 1714 5815 6401 -1 -1 3292 0.0342989
+Chain
+	Aln	0	-reference_392_aligned_292_F_111_4620_0 483 4584 4714 +edge_1_0_+disjointig_1_0_6401 585 4686 6401 -1 -1 3292 0.0342989
+Chain
+	Aln	1	+reference_845_aligned_474_F_6_4148_125 7 3586 4185 -edge_1_0_+disjointig_1_0_6401 2150 5815 6401 -1 -1 2622 0.0379651
+Chain
+	Aln	0	-reference_845_aligned_474_F_6_4148_125 598 4177 4185 +edge_1_0_+disjointig_1_0_6401 585 4250 6401 -1 -1 2622 0.0379651
+Chain
+	Aln	1	+reference_13_aligned_294_F_124_4905_1 139 4536 4956 -edge_1_0_+disjointig_1_0_6401 1334 5804 6401 -1 -1 3538 0.0354066
+Chain
+	Aln	0	-reference_13_aligned_294_F_124_4905_1 419 4816 4956 +edge_1_0_+disjointig_1_0_6401 596 5066 6401 -1 -1 3538 0.0354066
+Chain
+	Aln	1	+reference_107_aligned_441_F_9_5100_107 55 4325 5127 -edge_1_0_+disjointig_1_0_6401 1460 5815 6401 -1 -1 3197 0.0406304
+Chain
+	Aln	0	-reference_107_aligned_441_F_9_5100_107 801 5071 5127 +edge_1_0_+disjointig_1_0_6401 585 4940 6401 -1 -1 3197 0.0406304
+Chain
+	Aln	1	+reference_151_aligned_307_F_86_3528_19 87 3516 3537 -edge_1_0_+disjointig_1_0_6401 1456 4980 6401 -1 -1 2678 0.0366164
+Chain
+	Aln	0	-reference_151_aligned_307_F_86_3528_19 20 3449 3537 +edge_1_0_+disjointig_1_0_6401 1420 4944 6401 -1 -1 2678 0.0366164
+Chain
+	Aln	1	+reference_862_aligned_209_F_433_3073_799 434 3444 4244 -edge_1_0_+disjointig_1_0_6401 2167 5238 6401 -1 -1 2456 0.0340793
+Chain
+	Aln	0	-reference_862_aligned_209_F_433_3073_799 799 3809 4244 +edge_1_0_+disjointig_1_0_6401 1162 4233 6401 -1 -1 2456 0.0340793
+Chain
+	Aln	0	+reference_206_aligned_438_R_6_5211_110 1008 5207 5214 +edge_1_0_+disjointig_1_0_6401 586 4890 6401 -1 -1 3059 0.0459643
+Chain
+	Aln	1	-reference_206_aligned_438_R_6_5211_110 6 4205 5214 -edge_1_0_+disjointig_1_0_6401 1510 5814 6401 -1 -1 3059 0.0459643
+Chain
+	Aln	1	+reference_207_aligned_175_F_476_3724_19 477 4137 4156 -edge_1_0_+disjointig_1_0_6401 1512 5235 6401 -1 -1 2893 0.0347997
+Chain
+	Aln	0	-reference_207_aligned_175_F_476_3724_19 18 3678 4156 +edge_1_0_+disjointig_1_0_6401 1165 4888 6401 -1 -1 2893 0.0347997
+Chain
+	Aln	0	+reference_758_aligned_288_R_37_4438_643 1295 4933 4971 +edge_1_0_+disjointig_1_0_6401 605 4338 6401 -1 -1 2656 0.0414261
+Chain
+	Aln	1	-reference_758_aligned_288_R_37_4438_643 37 3675 4971 -edge_1_0_+disjointig_1_0_6401 2062 5795 6401 -1 -1 2656 0.0414261
+Chain
+	Aln	1	+reference_121_aligned_386_F_324_5136_2 368 4683 5429 -edge_1_0_+disjointig_1_0_6401 1469 5806 6401 -1 -1 3580 0.0314776
+Chain
+	Aln	0	-reference_121_aligned_386_F_324_5136_2 745 5060 5429 +edge_1_0_+disjointig_1_0_6401 594 4931 6401 -1 -1 3580 0.0314776
+Chain
+	Aln	1	+reference_69_aligned_483_F_325_4190_2 325 4452 4465 -edge_1_0_+disjointig_1_0_6401 1373 5552 6401 -1 -1 3166 0.0410833
+Chain
+	Aln	0	-reference_69_aligned_483_F_325_4190_2 12 4139 4465 +edge_1_0_+disjointig_1_0_6401 848 5027 6401 -1 -1 3166 0.0410833
+Chain
+	Aln	0	+reference_104_aligned_486_R_58_4499_920 1014 5257 5315 +edge_1_0_+disjointig_1_0_6401 589 4993 6401 -1 -1 3186 0.0362424
+Chain
+	Aln	1	-reference_104_aligned_486_R_58_4499_920 57 4300 5315 -edge_1_0_+disjointig_1_0_6401 1407 5811 6401 -1 -1 3186 0.0362424
+Chain
+	Aln	1	+reference_107_aligned_495_F_33_3962_1168 34 3917 5086 -edge_1_0_+disjointig_1_0_6401 1412 5372 6401 -1 -1 3053 0.0340993
+Chain
+	Aln	0	-reference_107_aligned_495_F_33_3962_1168 1168 5051 5086 +edge_1_0_+disjointig_1_0_6401 1028 4988 6401 -1 -1 3053 0.0340993

@@ -1,0 +1,4 @@
+Edge	0	3	2	0	0	0	71	-1
+	Sequence	+edge_1_0_+disjointig_1_0_6401 6401 1 6402 0 6401
+Edge	1	1	0	0	0	0	71	-1
+	Sequence	-edge_1_0_+disjointig_1_0_6401 6401 -1 6402 0 6401
